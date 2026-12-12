@@ -1,0 +1,4 @@
+01	https://yoyacool.e-harp.jp/yokkaichi/FacilityAvailability/Index/242021/0401?rc=003&ptn=1	https://yoyacool.e-harp.jp/yokkaichi/FacilityAvailability/Index/242021/0401?rc=003&ptn=1&d=2026-12-12T00%3A00%3A00&sd=2026-11-29&ed=2027-01-02
+02	スキップ	https://yoyacool.e-harp.jp/yokkaichi/FacilityAvailability/Index/242021/0401?rc=003&ptn=1&d=2026-12-12T00%3A00%3A00&sd=2026-11-29&ed=2027-01-02
+03	click	https://yoyacool.e-harp.jp/yokkaichi/FacilityAvailability/Index/242021/0401?rc=003&ptn=1&d=2026-12-12T00%3A00%3A00&sd=2026-12-27&ed=2027-02-06
+04	click	https://yoyacool.e-harp.jp/yokkaichi/FacilityAvailability/Index/242021/0401?rc=003&ptn=1&d=2026-12-12T00%3A00%3A00&sd=2027-01-31&ed=2027-03-06
