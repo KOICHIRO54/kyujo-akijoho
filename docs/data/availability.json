@@ -1,24 +1,24 @@
 {
- "generated_at": "2026-12-17T12:40+09:00",
+ "generated_at": "2026-12-18T01:13+09:00",
  "fetched_at": {
   "komaki": "2026-11-09T19:26+09:00",
   "tajimi": "2026-11-09T19:26+09:00",
-  "seto": "2026-12-17T12:40+09:00",
-  "kasugai": "2026-12-17T12:40+09:00",
-  "miyoshi": "2026-12-17T12:40+09:00",
-  "ichinomiya": "2026-12-17T12:40+09:00",
   "yokkaichi1": "2026-12-17T12:40+09:00",
-  "kani": "2026-12-17T12:40+09:00",
-  "shinrin": "2026-12-17T12:40+09:00",
-  "gamagori": "2026-12-17T12:40+09:00",
-  "kourogi": "2026-12-17T12:40+09:00",
-  "hokusei": "2026-12-17T12:40+09:00",
   "yokkaichi2": "2026-12-17T12:40+09:00",
-  "obu": "2026-12-17T12:40+09:00",
-  "handa": "2026-12-17T12:40+09:00",
-  "agui": "2026-12-17T12:40+09:00",
-  "shinshiro": "2026-12-17T12:40+09:00",
-  "ichii": "2026-12-17T12:40+09:00"
+  "ichii": "2026-12-18T01:13+09:00",
+  "hokusei": "2026-12-18T01:13+09:00",
+  "gamagori": "2026-12-18T01:13+09:00",
+  "kani": "2026-12-18T01:13+09:00",
+  "agui": "2026-12-18T01:13+09:00",
+  "miyoshi": "2026-12-18T01:13+09:00",
+  "shinrin": "2026-12-18T01:13+09:00",
+  "ichinomiya": "2026-12-18T01:13+09:00",
+  "kourogi": "2026-12-18T01:13+09:00",
+  "shinshiro": "2026-12-18T01:13+09:00",
+  "seto": "2026-12-18T01:13+09:00",
+  "obu": "2026-12-18T01:13+09:00",
+  "handa": "2026-12-18T01:13+09:00",
+  "kasugai": "2026-12-18T01:13+09:00"
  },
  "status": {
   "aichi_kyodo:kasugai": {
@@ -68,7 +68,7 @@
   },
   "kani:kani": {
    "ok": true,
-   "count": 73,
+   "count": 72,
    "error": null
   },
   "komaki:komaki": {
@@ -77,8 +77,7 @@
   },
   "nagoya_sporec:mizuho": {
    "ok": false,
-   "count": 0,
-   "error": "空き表を読み取れず（debug/ を確認）"
+   "error": "StepError: プルダウンが見つからない: select[name=syumoku]"
   },
   "net_aichi:kourogi": {
    "ok": true,
@@ -105,52 +104,15 @@
    "error": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"https://www2.pf489.com/tajimi/WebR/\", waiting until \"domcontentloaded\"\n"
   },
   "yokkaichi:yokkaichi1": {
-   "ok": true,
-   "count": 98,
-   "error": null
+   "ok": false,
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.\nCall log:\nwaiting for locator(\"button[aria-label^='次の月']\").first\n"
   },
   "yokkaichi:yokkaichi2": {
-   "ok": true,
-   "count": 98,
-   "error": null
+   "ok": false,
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.\nCall log:\nwaiting for locator(\"button[aria-label^='次の月']\").first\n"
   }
  },
  "slots": [
-  {
-   "field": "ichinomiya",
-   "date": "2026-12-17",
-   "slot": "終日（日単位の目安）",
-   "status": "利用不可",
-   "raw": "－"
-  },
-  {
-   "field": "kani",
-   "date": "2026-12-17",
-   "slot": "09:00-21:00",
-   "status": "予約済",
-   "raw": "12/17(木) 07:00～15:00"
-  },
-  {
-   "field": "tajimi",
-   "date": "2026-12-17",
-   "slot": "終日（日単位の目安）",
-   "status": "空き",
-   "raw": "○"
-  },
-  {
-   "field": "yokkaichi1",
-   "date": "2026-12-17",
-   "slot": "終日（日単位の目安）",
-   "status": "空き",
-   "raw": "空き状況のみ"
-  },
-  {
-   "field": "yokkaichi2",
-   "date": "2026-12-17",
-   "slot": "終日（日単位の目安）",
-   "status": "空き",
-   "raw": "空き状況のみ"
-  },
   {
    "field": "ichinomiya",
    "date": "2026-12-18",
@@ -1450,8 +1412,8 @@
    "field": "ichinomiya",
    "date": "2026-12-27",
    "slot": "終日（日単位の目安）",
-   "status": "予約済",
-   "raw": "×"
+   "status": "利用不可",
+   "raw": "－"
   },
   {
    "field": "kani",
@@ -7518,6 +7480,13 @@
   {
    "field": "ichinomiya",
    "date": "2027-03-16",
+   "slot": "終日（日単位の目安）",
+   "status": "予約済",
+   "raw": "×"
+  },
+  {
+   "field": "ichinomiya",
+   "date": "2027-03-17",
    "slot": "終日（日単位の目安）",
    "status": "予約済",
    "raw": "×"
