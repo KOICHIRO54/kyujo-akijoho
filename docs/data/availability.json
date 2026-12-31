@@ -1,67 +1,60 @@
 {
- "generated_at": "2026-12-31T13:09+09:00",
+ "generated_at": "2027-01-01T02:29+09:00",
  "fetched_at": {
-  "kani": "2026-12-24T12:40+09:00",
-  "tajimi": "2026-11-09T19:26+09:00",
   "gamagori": "2026-12-31T13:09+09:00",
-  "ichinomiya": "2026-12-31T13:09+09:00",
-  "ichii": "2026-12-31T13:09+09:00",
-  "yokkaichi1": "2026-12-31T13:09+09:00",
-  "yokkaichi2": "2026-12-31T13:09+09:00",
-  "obu": "2026-12-31T13:09+09:00",
-  "hokusei": "2026-12-31T13:09+09:00",
+  "tajimi": "2026-11-09T19:26+09:00",
   "handa": "2026-12-31T13:09+09:00",
+  "kani": "2026-12-24T12:40+09:00",
   "agui": "2026-12-31T13:09+09:00",
-  "kourogi": "2026-12-31T13:09+09:00",
   "miyoshi": "2026-12-31T13:09+09:00",
-  "shinrin": "2026-12-31T13:09+09:00",
   "seto": "2026-12-31T13:09+09:00",
-  "shinshiro": "2026-12-31T13:09+09:00"
+  "obu": "2026-12-31T13:09+09:00",
+  "yokkaichi1": "2027-01-01T02:29+09:00",
+  "shinshiro": "2027-01-01T02:29+09:00",
+  "hokusei": "2027-01-01T02:29+09:00",
+  "ichii": "2027-01-01T02:29+09:00",
+  "shinrin": "2027-01-01T02:29+09:00",
+  "ichinomiya": "2027-01-01T02:29+09:00",
+  "kourogi": "2027-01-01T02:29+09:00",
+  "yokkaichi2": "2027-01-01T02:29+09:00"
  },
  "status": {
   "aichi_kyodo:kasugai": {
    "ok": false,
-   "count": 0,
-   "error": "空き表を読み取れず（debug/ を確認）"
+   "error": "StepError: 見つからない: 多機能版"
   },
   "aichi_kyodo:obu": {
-   "ok": true,
-   "count": 88,
-   "error": null
+   "ok": false,
+   "error": "StepError: 見つからない: 多機能版"
   },
   "aichi_kyodo:gamagori": {
-   "ok": true,
-   "count": 132,
-   "error": null
+   "ok": false,
+   "error": "StepError: 見つからない: 多機能版"
   },
   "aichi_kyodo:seto": {
-   "ok": true,
-   "count": 110,
-   "error": null
+   "ok": false,
+   "error": "StepError: 見つからない: 多機能版"
   },
   "aichi_kyodo:handa": {
-   "ok": true,
-   "count": 44,
-   "error": null
+   "ok": false,
+   "error": "StepError: 見つからない: 多機能版"
   },
   "aichi_kyodo:miyoshi": {
-   "ok": true,
-   "count": 22,
-   "error": null
+   "ok": false,
+   "error": "StepError: 見つからない: 多機能版"
   },
   "aichi_kyodo:agui": {
-   "ok": true,
-   "count": 22,
-   "error": null
+   "ok": false,
+   "error": "StepError: 見つからない: 多機能版"
   },
   "hokusei:hokusei": {
    "ok": true,
-   "count": 42,
+   "count": 41,
    "error": null
   },
   "ichinomiya:ichinomiya": {
    "ok": true,
-   "count": 83,
+   "count": 87,
    "error": null
   },
   "kani:kani": {
@@ -78,22 +71,22 @@
   },
   "net_aichi:kourogi": {
    "ok": true,
-   "count": 41,
+   "count": 40,
    "error": null
   },
   "net_aichi:ichii": {
    "ok": true,
-   "count": 41,
+   "count": 40,
    "error": null
   },
   "net_aichi:shinrin": {
    "ok": true,
-   "count": 46,
+   "count": 44,
    "error": null
   },
   "net_aichi:shinshiro": {
    "ok": true,
-   "count": 61,
+   "count": 60,
    "error": null
   },
   "tajimi:tajimi": {
@@ -112,20 +105,6 @@
   }
  },
  "slots": [
-  {
-   "field": "yokkaichi1",
-   "date": "2026-12-31",
-   "slot": "終日（日単位の目安）",
-   "status": "利用不可",
-   "raw": "休館日"
-  },
-  {
-   "field": "yokkaichi2",
-   "date": "2026-12-31",
-   "slot": "終日（日単位の目安）",
-   "status": "利用不可",
-   "raw": "休館日"
-  },
   {
    "field": "agui",
    "date": "2027-01-01",
@@ -188,27 +167,6 @@
    "slot": "午後 13:00-17:00",
    "status": "利用不可",
    "raw": "時間帯なし"
-  },
-  {
-   "field": "hokusei",
-   "date": "2027-01-01",
-   "slot": "06:00-17:00",
-   "status": "空き",
-   "raw": "予約なし"
-  },
-  {
-   "field": "ichii",
-   "date": "2027-01-01",
-   "slot": "3面 06:00-17:00",
-   "status": "利用不可",
-   "raw": "0/3面空き"
-  },
-  {
-   "field": "kourogi",
-   "date": "2027-01-01",
-   "slot": "3面 00:00-17:00",
-   "status": "利用不可",
-   "raw": "0/3面空き"
   },
   {
    "field": "miyoshi",
@@ -279,27 +237,6 @@
    "slot": "18:00-21:00",
    "status": "利用不可",
    "raw": "時間帯なし"
-  },
-  {
-   "field": "shinrin",
-   "date": "2027-01-01",
-   "slot": "第１野球場 09:00-17:00",
-   "status": "利用不可",
-   "raw": "休館"
-  },
-  {
-   "field": "shinrin",
-   "date": "2027-01-01",
-   "slot": "第２野球場 09:00-17:00",
-   "status": "利用不可",
-   "raw": "休館"
-  },
-  {
-   "field": "shinshiro",
-   "date": "2027-01-01",
-   "slot": "07:00-19:00",
-   "status": "利用不可",
-   "raw": "休館"
   },
   {
    "field": "yokkaichi1",
@@ -1292,8 +1229,8 @@
    "field": "ichinomiya",
    "date": "2027-01-10",
    "slot": "終日（日単位の目安）",
-   "status": "予約済",
-   "raw": "×"
+   "status": "利用不可",
+   "raw": "－"
   },
   {
    "field": "kani",
@@ -3708,14 +3645,14 @@
    "date": "2027-01-30",
    "slot": "終日（日単位の目安）",
    "status": "空き",
-   "raw": "利用可能"
+   "raw": "空き状況のみ"
   },
   {
    "field": "yokkaichi2",
    "date": "2027-01-30",
    "slot": "終日（日単位の目安）",
    "status": "空き",
-   "raw": "利用可能"
+   "raw": "空き状況のみ"
   },
   {
    "field": "agui",
@@ -7085,11 +7022,39 @@
    "raw": "×"
   },
   {
+   "field": "yokkaichi1",
+   "date": "2027-03-07",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "利用可能"
+  },
+  {
+   "field": "yokkaichi2",
+   "date": "2027-03-07",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "利用可能"
+  },
+  {
    "field": "ichinomiya",
    "date": "2027-03-08",
    "slot": "終日（日単位の目安）",
    "status": "予約済",
    "raw": "×"
+  },
+  {
+   "field": "yokkaichi1",
+   "date": "2027-03-08",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "利用可能"
+  },
+  {
+   "field": "yokkaichi2",
+   "date": "2027-03-08",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "利用可能"
   },
   {
    "field": "ichinomiya",
@@ -7099,11 +7064,39 @@
    "raw": "×"
   },
   {
+   "field": "yokkaichi1",
+   "date": "2027-03-09",
+   "slot": "終日（日単位の目安）",
+   "status": "予約済",
+   "raw": "空きなし"
+  },
+  {
+   "field": "yokkaichi2",
+   "date": "2027-03-09",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "利用可能"
+  },
+  {
    "field": "ichinomiya",
    "date": "2027-03-10",
    "slot": "終日（日単位の目安）",
    "status": "予約済",
    "raw": "×"
+  },
+  {
+   "field": "yokkaichi1",
+   "date": "2027-03-10",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "利用可能"
+  },
+  {
+   "field": "yokkaichi2",
+   "date": "2027-03-10",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "利用可能"
   },
   {
    "field": "ichinomiya",
@@ -7113,11 +7106,39 @@
    "raw": "×"
   },
   {
+   "field": "yokkaichi1",
+   "date": "2027-03-11",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "利用可能"
+  },
+  {
+   "field": "yokkaichi2",
+   "date": "2027-03-11",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "利用可能"
+  },
+  {
    "field": "ichinomiya",
    "date": "2027-03-12",
    "slot": "終日（日単位の目安）",
    "status": "予約済",
    "raw": "×"
+  },
+  {
+   "field": "yokkaichi1",
+   "date": "2027-03-12",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "利用可能"
+  },
+  {
+   "field": "yokkaichi2",
+   "date": "2027-03-12",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "利用可能"
   },
   {
    "field": "ichinomiya",
@@ -7127,11 +7148,39 @@
    "raw": "×"
   },
   {
+   "field": "yokkaichi1",
+   "date": "2027-03-13",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "利用可能"
+  },
+  {
+   "field": "yokkaichi2",
+   "date": "2027-03-13",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "利用可能"
+  },
+  {
    "field": "ichinomiya",
    "date": "2027-03-14",
    "slot": "終日（日単位の目安）",
    "status": "予約済",
    "raw": "×"
+  },
+  {
+   "field": "yokkaichi1",
+   "date": "2027-03-14",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "利用可能"
+  },
+  {
+   "field": "yokkaichi2",
+   "date": "2027-03-14",
+   "slot": "終日（日単位の目安）",
+   "status": "予約済",
+   "raw": "空きなし"
   },
   {
    "field": "ichinomiya",
@@ -7141,11 +7190,39 @@
    "raw": "×"
   },
   {
+   "field": "yokkaichi1",
+   "date": "2027-03-15",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "利用可能"
+  },
+  {
+   "field": "yokkaichi2",
+   "date": "2027-03-15",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "利用可能"
+  },
+  {
    "field": "ichinomiya",
    "date": "2027-03-16",
    "slot": "終日（日単位の目安）",
    "status": "予約済",
    "raw": "×"
+  },
+  {
+   "field": "yokkaichi1",
+   "date": "2027-03-16",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "利用可能"
+  },
+  {
+   "field": "yokkaichi2",
+   "date": "2027-03-16",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "利用可能"
   },
   {
    "field": "ichinomiya",
@@ -7155,11 +7232,39 @@
    "raw": "×"
   },
   {
+   "field": "yokkaichi1",
+   "date": "2027-03-17",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "利用可能"
+  },
+  {
+   "field": "yokkaichi2",
+   "date": "2027-03-17",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "利用可能"
+  },
+  {
    "field": "ichinomiya",
    "date": "2027-03-18",
    "slot": "終日（日単位の目安）",
    "status": "予約済",
    "raw": "×"
+  },
+  {
+   "field": "yokkaichi1",
+   "date": "2027-03-18",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "利用可能"
+  },
+  {
+   "field": "yokkaichi2",
+   "date": "2027-03-18",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "利用可能"
   },
   {
    "field": "ichinomiya",
@@ -7169,11 +7274,39 @@
    "raw": "×"
   },
   {
+   "field": "yokkaichi1",
+   "date": "2027-03-19",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "利用可能"
+  },
+  {
+   "field": "yokkaichi2",
+   "date": "2027-03-19",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "利用可能"
+  },
+  {
    "field": "ichinomiya",
    "date": "2027-03-20",
    "slot": "終日（日単位の目安）",
    "status": "予約済",
    "raw": "×"
+  },
+  {
+   "field": "yokkaichi1",
+   "date": "2027-03-20",
+   "slot": "終日（日単位の目安）",
+   "status": "予約済",
+   "raw": "空きなし"
+  },
+  {
+   "field": "yokkaichi2",
+   "date": "2027-03-20",
+   "slot": "終日（日単位の目安）",
+   "status": "予約済",
+   "raw": "空きなし"
   },
   {
    "field": "ichinomiya",
@@ -7183,11 +7316,39 @@
    "raw": "×"
   },
   {
+   "field": "yokkaichi1",
+   "date": "2027-03-21",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "利用可能"
+  },
+  {
+   "field": "yokkaichi2",
+   "date": "2027-03-21",
+   "slot": "終日（日単位の目安）",
+   "status": "予約済",
+   "raw": "空きなし"
+  },
+  {
    "field": "ichinomiya",
    "date": "2027-03-22",
    "slot": "終日（日単位の目安）",
    "status": "予約済",
    "raw": "×"
+  },
+  {
+   "field": "yokkaichi1",
+   "date": "2027-03-22",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "利用可能"
+  },
+  {
+   "field": "yokkaichi2",
+   "date": "2027-03-22",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "利用可能"
   },
   {
    "field": "ichinomiya",
@@ -7197,11 +7358,39 @@
    "raw": "×"
   },
   {
+   "field": "yokkaichi1",
+   "date": "2027-03-23",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "利用可能"
+  },
+  {
+   "field": "yokkaichi2",
+   "date": "2027-03-23",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "利用可能"
+  },
+  {
    "field": "ichinomiya",
    "date": "2027-03-24",
    "slot": "終日（日単位の目安）",
    "status": "予約済",
    "raw": "×"
+  },
+  {
+   "field": "yokkaichi1",
+   "date": "2027-03-24",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "利用可能"
+  },
+  {
+   "field": "yokkaichi2",
+   "date": "2027-03-24",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "利用可能"
   },
   {
    "field": "ichinomiya",
@@ -7211,6 +7400,20 @@
    "raw": "×"
   },
   {
+   "field": "yokkaichi1",
+   "date": "2027-03-25",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "利用可能"
+  },
+  {
+   "field": "yokkaichi2",
+   "date": "2027-03-25",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "利用可能"
+  },
+  {
    "field": "ichinomiya",
    "date": "2027-03-26",
    "slot": "終日（日単位の目安）",
@@ -7218,11 +7421,165 @@
    "raw": "×"
   },
   {
+   "field": "yokkaichi1",
+   "date": "2027-03-26",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "利用可能"
+  },
+  {
+   "field": "yokkaichi2",
+   "date": "2027-03-26",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "利用可能"
+  },
+  {
    "field": "ichinomiya",
    "date": "2027-03-27",
    "slot": "終日（日単位の目安）",
    "status": "予約済",
    "raw": "×"
+  },
+  {
+   "field": "yokkaichi1",
+   "date": "2027-03-27",
+   "slot": "終日（日単位の目安）",
+   "status": "予約済",
+   "raw": "空きなし"
+  },
+  {
+   "field": "yokkaichi2",
+   "date": "2027-03-27",
+   "slot": "終日（日単位の目安）",
+   "status": "予約済",
+   "raw": "空きなし"
+  },
+  {
+   "field": "ichinomiya",
+   "date": "2027-03-28",
+   "slot": "終日（日単位の目安）",
+   "status": "予約済",
+   "raw": "×"
+  },
+  {
+   "field": "yokkaichi1",
+   "date": "2027-03-28",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "利用可能"
+  },
+  {
+   "field": "yokkaichi2",
+   "date": "2027-03-28",
+   "slot": "終日（日単位の目安）",
+   "status": "予約済",
+   "raw": "空きなし"
+  },
+  {
+   "field": "ichinomiya",
+   "date": "2027-03-29",
+   "slot": "終日（日単位の目安）",
+   "status": "予約済",
+   "raw": "×"
+  },
+  {
+   "field": "yokkaichi1",
+   "date": "2027-03-29",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "利用可能"
+  },
+  {
+   "field": "yokkaichi2",
+   "date": "2027-03-29",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "利用可能"
+  },
+  {
+   "field": "ichinomiya",
+   "date": "2027-03-30",
+   "slot": "終日（日単位の目安）",
+   "status": "予約済",
+   "raw": "×"
+  },
+  {
+   "field": "yokkaichi1",
+   "date": "2027-03-30",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "利用可能"
+  },
+  {
+   "field": "yokkaichi2",
+   "date": "2027-03-30",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "利用可能"
+  },
+  {
+   "field": "ichinomiya",
+   "date": "2027-03-31",
+   "slot": "終日（日単位の目安）",
+   "status": "予約済",
+   "raw": "×"
+  },
+  {
+   "field": "yokkaichi1",
+   "date": "2027-03-31",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "利用可能"
+  },
+  {
+   "field": "yokkaichi2",
+   "date": "2027-03-31",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "利用可能"
+  },
+  {
+   "field": "yokkaichi1",
+   "date": "2027-04-01",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "空き状況のみ"
+  },
+  {
+   "field": "yokkaichi2",
+   "date": "2027-04-01",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "空き状況のみ"
+  },
+  {
+   "field": "yokkaichi1",
+   "date": "2027-04-02",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "空き状況のみ"
+  },
+  {
+   "field": "yokkaichi2",
+   "date": "2027-04-02",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "空き状況のみ"
+  },
+  {
+   "field": "yokkaichi1",
+   "date": "2027-04-03",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "空き状況のみ"
+  },
+  {
+   "field": "yokkaichi2",
+   "date": "2027-04-03",
+   "slot": "終日（日単位の目安）",
+   "status": "空き",
+   "raw": "空き状況のみ"
   }
  ]
 }
