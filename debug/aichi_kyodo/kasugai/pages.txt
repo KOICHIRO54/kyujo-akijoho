@@ -1,0 +1,2 @@
+01	https://www.e-shisetsu.e-aichi.jp/web_info.html	https://www.e-shisetsu.e-aichi.jp/web_info.html
+02	error	https://www.e-shisetsu.e-aichi.jp/web_info.html
